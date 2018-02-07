@@ -1,4 +1,3 @@
-# Setting up your google places API key.
 
 The final exercises in this workshop depend on the google places API, and you'll need to generate a free API key in order to use it. It'll take about one minute to set this up.
 
